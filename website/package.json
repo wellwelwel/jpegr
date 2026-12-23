@@ -15,7 +15,7 @@
     "@vitejs/plugin-legacy": "^8.2.2",
     "@vitejs/plugin-react": "^5.2.0",
     "autoprefixer": "^10.4.23",
-    "cssnano": "^7.1.2",
+    "cssnano": "^10.2.0",
     "packages-update": "^2.0.0",
     "postcss": "^8.5.26",
     "prettier": "^3.7.4",
